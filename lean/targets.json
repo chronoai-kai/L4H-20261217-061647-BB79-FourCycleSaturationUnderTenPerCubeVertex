@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "090a9841004ed0166f6d08aaf3f962c4d08f6747d211cf8e13b0d44f1765795c",
-      "source": {
-        "revision": "42fc8e4cb384207bc18344eeca160677bdf97cb9",
-        "path": "README.md",
-        "sha256": "00c7a4bdd9a0eadd51811f7f63f64de65da767552642c3d21f291e347429b43a",
-        "authors": [
-          "J. Robert Johnson",
-          "Trevor Pinto"
-        ],
-        "locator": "Open Problem Garden, node 60002, Discussion, Johnson and Pinto on squares",
-        "prior_credit": "Johnson and Pinto prove this strict bound for every dimension in Theorem 3."
-      },
       "reading": {
         "en": {
           "statement": "For every $d\\ge1$, some $C_4$-saturated spanning subgraph of $Q_d$ has fewer than $10\\cdot2^d$ edges.",
@@ -36,7 +23,44 @@
           "title": "超立方体中的稀疏四圈饱和生成子图",
           "value": "边数与顶点数之比严格小于十的构造在各维均成立。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A square in dimension two requires three retained edges. A host with no forbidden copy must retain every edge.",
+        "correspondence": {
+          "conclusion": "For every $d\\ge1$, some $C_4$-saturated spanning subgraph of $Q_d$ has fewer than $10\\cdot2^d$ edges.",
+          "correspondence": "This improves the earlier estimate proportional to the edge count of the cube. Pair consecutive vertices including the last and first. Injectivity enforces simplicity. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "definitions": "Pair consecutive vertices including the last and first. Injectivity enforces simplicity. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all simple cycles of the specified length in this cube as $\\mathcal C$.",
+          "reviewer": "site-review-f543HTxNP53oOktqZmabu4R7qnLbtIhpg9zIEjIoyyQ",
+          "scope": "The square graph is the two-dimensional cube. The single edge in dimension one is retained. The existence of the spanning edge set gives the strict upper bound.",
+          "source_statement": "For every $d\\ge1$, some $C_4$-saturated spanning subgraph of $Q_d$ has fewer than $10\\cdot2^d$ edges."
+        },
+        "dependencies": "Finite sets, cardinality and elementary arithmetic.",
+        "domains": "Finite binary cubes with ordinary saturation for simple cycles.",
+        "evidence": {
+          "audit_sha256": "b79d113bc9b5e338d8ce58c2df96b166b87d267cf58a95a3022ccd32f98db562",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e4426161704fe49f076002fd39c871471fce11f3526602c78681e78e693b10f5"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-42fc8e4cb384207bc18344eeca160677bdf97cb9",
+        "reviewer": "site-review-f543HTxNP53oOktqZmabu4R7qnLbtIhpg9zIEjIoyyQ",
+        "source_sha256": "00c7a4bdd9a0eadd51811f7f63f64de65da767552642c3d21f291e347429b43a",
+        "target_digest": "090a9841004ed0166f6d08aaf3f962c4d08f6747d211cf8e13b0d44f1765795c"
+      },
+      "source": {
+        "authors": [
+          "J. Robert Johnson",
+          "Trevor Pinto"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, Johnson and Pinto on squares",
+        "path": "README.md",
+        "prior_credit": "Johnson and Pinto prove this strict bound for every dimension in Theorem 3.",
+        "revision": "42fc8e4cb384207bc18344eeca160677bdf97cb9",
+        "sha256": "00c7a4bdd9a0eadd51811f7f63f64de65da767552642c3d21f291e347429b43a"
+      },
+      "state": "ready",
+      "target_digest": "090a9841004ed0166f6d08aaf3f962c4d08f6747d211cf8e13b0d44f1765795c"
     }
   }
 }
