@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "长度四的首尾相接得到四条边，允许宿主另有边。",
+      "clause": "cycle",
+      "conclusion": "取得简单圈的完整边集，起点与方向不再影响计数。",
+      "definitions": "后继对长度取余，末位也与首位组成一条边。",
+      "dependencies": "位置上界推出长度为正，余数确为有效下标。",
+      "hypotheses": "所有位置像互异且相邻位置产生的边属于宿主。",
+      "nonvacuity": "二维的四个顶点按单比特变化可排列成一个圈。",
+      "quantifiers": "枚举从指定长度的位置集到全部二进制词的映射。",
+      "scope_and_credit": "保留原页中通常的简单圈，未增加诱导条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一维没有四圈，保留唯一边所得一严格小于二十。",
+      "clause": "bound",
+      "conclusion": "基数严格小于顶点数的十倍，等号情形不允许。",
+      "definitions": "边数取无序对集合的基数，顶点数为二的维数次幂。",
+      "dependencies": "对有限候选取最小值，存在小见证与最小值严格上界等价。",
+      "hypotheses": "各缺边分别补到同一无圈边集，不能依赖前次补边。",
+      "nonvacuity": "二维去掉正方形任一边，三个剩余边符合全部要求。",
+      "quantifiers": "每个正维数都有自己的一个饱和生成边集。",
+      "scope_and_credit": "引用第一版定理三的普通饱和，区分前面的半饱和结果。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e4426161704fe49f076002fd39c871471fce11f3526602c78681e78e693b10f5",
+  "repository": "lean4human/L4H-20261217-061647-BB79-FourCycleSaturationUnderTenPerCubeVertex",
+  "reviewer_operation": "site-review-f543HTxNP53oOktqZmabu4R7qnLbtIhpg9zIEjIoyyQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对第一版定理三的严格上界与第四节构造。二维子立方体与简单四圈相同，每一维存在满足普通饱和的见证便足以约束最小值。包括没有四圈的一维情形。",
+  "source_digest": "00c7a4bdd9a0eadd51811f7f63f64de65da767552642c3d21f291e347429b43a",
+  "target_id": "proposition"
+}
