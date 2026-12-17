@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB79-FourCycleSaturationUnderTenPerCubeVertex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "090a9841004ed0166f6d08aaf3f962c4d08f6747d211cf8e13b0d44f1765795c",
+      "source": {
+        "revision": "42fc8e4cb384207bc18344eeca160677bdf97cb9",
+        "path": "README.md",
+        "sha256": "00c7a4bdd9a0eadd51811f7f63f64de65da767552642c3d21f291e347429b43a",
+        "authors": [
+          "J. Robert Johnson",
+          "Trevor Pinto"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, Johnson and Pinto on squares",
+        "prior_credit": "Johnson and Pinto prove this strict bound for every dimension in Theorem 3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $d\\ge1$, some $C_4$-saturated spanning subgraph of $Q_d$ has fewer than $10\\cdot2^d$ edges.",
+          "title": "Sparse square-saturated spanning subgraphs of the cube",
+          "value": "Ten edges per vertex already suffice as a strict upper bound on the edge count divided by the number of vertices."
+        },
+        "zh": {
+          "statement": "对一切 $d\\ge1$，存在边数严格少于 $10\\cdot2^d$ 的 $Q_d$ 的四圈饱和生成子图。",
+          "title": "超立方体中的稀疏四圈饱和生成子图",
+          "value": "边数与顶点数之比严格小于十的构造在各维均成立。"
+        }
+      }
+    }
+  }
 }
